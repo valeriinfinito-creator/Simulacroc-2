@@ -1,0 +1,13 @@
+{
+  "name": "report-service",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "exceljs": "^4.4.0",
+    "pg": "^8.12.0"
+  }
+}

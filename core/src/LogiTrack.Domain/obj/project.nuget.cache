@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "D18j8XO1tfI=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ADMIN\\Documents\\LogiTrack\\core\\src\\LogiTrack.Domain\\LogiTrack.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ADMIN\\.nuget\\packages\\fluentvalidation\\12.1.1\\fluentvalidation.12.1.1.nupkg.sha512"
+  ],
+  "logs": []
+}
